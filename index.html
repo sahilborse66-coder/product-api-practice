@@ -3,55 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product API</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f2f2f2;
-            margin: 0;
-            padding: 40px;
-            text-align: center;
-        }
-
-        #product {
-            width: 350px;
-            margin: 30px auto;
-            background-color: white;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 0 15px rgba(0,0,0,0.2);
-        }
-
-        #product img {
-            width: 250px;
-            height: 250px;
-            object-fit: contain;
-        }
-
-        #product h1 {
-            color: #222;
-        }
-
-        #product h2 {
-            color: green;
-        }
-
-        #product p {
-            color: #555;
-            font-size: 16px;
-        }
-    </style>
+    <title>Document</title>
 </head>
 
 <body>
 
-    <div id="product">
-        <h1>Product API Practice</h1>
-        <p> product(1) type </p>
-    </div>
+    <script>
+        let rand = Math.random();
+        let first, second, third;
 
-    <script src="script.js"></script>
+        // 0 - 0.33 - 0.66 - 1
+
+        if (rand < 0.33) {
+            first = "Crazy";
+        }
+        else if (rand < 0.66 && rand >= 0.33) {
+            first = "Amazing";
+        }
+        else {
+            first = "Fire";
+        }
+
+        rand = Math.random();
+
+        if (rand < 0.33) {
+            second = "Engine";
+        }
+        else if (rand < 0.66 && rand >= 0.33) {
+            second = "Foods";
+        }
+        else {
+            second = "Garments";
+        }
+
+        rand = Math.random();
+
+        if (rand < 0.33) {
+            third = "Bros";
+        }
+        else if (rand < 0.66 && rand >= 0.33) {
+            third = "Limited";
+        }
+        else {
+            third = "Hub";
+        }
+
+        console.log(`${first} ${second} ${third}`);
+    </script>
 
 </body>
 </html>
